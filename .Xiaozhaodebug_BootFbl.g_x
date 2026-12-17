@@ -1,0 +1,97 @@
+<CodeGenerationInfo>
+  <ToolchainSettings>
+    <option>
+      <name>PE_G_4PEx_ToolChain_C_Compiler_Includes</name>
+      <values lines_count="9">
+        <Line>"${ProjDirPath}/SDK/platform/drivers/src/clock/S32K1xx"</Line>
+        <Line>"${ProjDirPath}/SDK/rtos/osif/"</Line>
+        <Line>"${ProjDirPath}/SDK/platform/pal/inc"</Line>
+        <Line>"${ProjDirPath}/SDK/platform/pal/inc"</Line>
+        <Line>"${ProjDirPath}/SDK/platform/devices"</Line>
+        <Line>"${ProjDirPath}/SDK/platform/devices/common"</Line>
+        <Line>"${ProjDirPath}/SDK/platform/devices/S32K144/include"</Line>
+        <Line>"${ProjDirPath}/SDK/platform/devices/S32K144/startup"</Line>
+        <Line>"${ProjDirPath}/SDK/platform/drivers/inc"</Line>
+      </values>
+    </option>
+    <option>
+      <name>PE_G_4PEx_ilg_gnuarmeclipse_managedbuild_cross_option_c_compiler_defs</name>
+      <values lines_count="1">
+        <Line>"CPU_S32K144_100"</Line>
+      </values>
+    </option>
+  </ToolchainSettings>
+  <GeneratedFilesList>
+    <GeneratedByPE>
+      <File Name="SDK/platform/drivers/src/flexcan/flexcan_irq.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476409" FileType="1048576" />
+      <File Name="Generated_Code/dmaController1.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476456" FileType="45637" CompNumb="6" />
+      <File Name="SDK/platform/drivers/inc/flexcan_driver.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476435" FileType="1048576" />
+      <File Name="Generated_Code/can_pal_cfg.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476439" FileType="45637" CompNumb="1" />
+      <File Name="SDK/platform/drivers/src/edma/edma_hw_access.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476079" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/flexcan/flexcan_irq.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476422" FileType="1048576" />
+      <File Name="SDK/platform/devices/S32K144/startup/system_S32K144.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476330" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/lpuart/lpuart_driver.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476170" FileType="1048576" />
+      <File Name="SDK/rtos/osif/osif.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476114" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/scg_hw_access.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476002" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/edma/edma_hw_access.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476054" FileType="1048576" />
+      <File Name="SDK/platform/devices/S32K144/startup/system_S32K144.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476334" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/edma/edma_driver.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476042" FileType="1048576" />
+      <File Name="Generated_Code/clockMan1.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476460" FileType="45637" CompNumb="3" />
+      <File Name="Generated_Code/Cpu.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476443" FileType="45637" CompNumb="1" />
+      <File Name="SDK/platform/drivers/src/lpuart/lpuart_hw_access.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476159" FileType="1048576" />
+      <File Name="Generated_Code/clockMan1.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476459" FileType="45637" CompNumb="3" />
+      <File Name="Generated_Code/Cpu.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476440" FileType="45637" CompNumb="1" />
+      <File Name="SDK/platform/drivers/src/lpuart/lpuart_hw_access.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476143" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/pins/pins_gpio_hw_access.h" FileDate="2025-06-09, 16:07:55" FileAge="1749456475861" FileType="1048576" />
+      <File Name="SDK/platform/pal/inc/can_pal.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476239" FileType="1048576" />
+      <File Name="SDK/rtos/osif/osif_baremetal.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476128" FileType="1048576" />
+      <File Name="Generated_Code/pin_mux.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476465" FileType="45637" CompNumb="2" />
+      <File Name="SDK/platform/drivers/inc/clock_manager.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476029" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/pins/pins_port_hw_access.h" FileDate="2025-06-09, 16:07:55" FileAge="1749456475897" FileType="1048576" />
+      <File Name="Documentation/Xiaozhaodebug_BootFbl.txt" FileDate="2025-06-09, 16:07:56" FileAge="1749456476522" FileType="3072" />
+      <File Name="SDK/platform/drivers/inc/pins_driver.h" FileDate="2025-06-09, 16:07:55" FileAge="1749456475875" FileType="1048576" />
+      <File Name="Generated_Code/pin_mux.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476462" FileType="45637" CompNumb="2" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/pcc_hw_access.h" FileDate="2025-06-09, 16:07:55" FileAge="1749456475978" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/pins/pins_driver.c" FileDate="2025-06-09, 16:07:55" FileAge="1749456475849" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/pins/pins_port_hw_access.c" FileDate="2025-06-09, 16:07:55" FileAge="1749456475887" FileType="1048576" />
+      <File Name="SDK/platform/devices/status.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476264" FileType="1048576" />
+      <File Name="SDK/platform/devices/callbacks.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476285" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/smc_hw_access.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476018" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/clock_S32K1xx.h" FileDate="2025-06-09, 16:07:55" FileAge="1749456475965" FileType="1048576" />
+      <File Name="Generated_Code/can_pal1.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476448" FileType="45637" CompNumb="12" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/clock_S32K1xx.c" FileDate="2025-06-09, 16:07:55" FileAge="1749456475932" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/flexcan/flexcan_driver.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476399" FileType="1048576" />
+      <File Name="Documentation/Xiaozhaodebug_BootFbl_Settings.xml" FileDate="2025-06-09, 16:07:56" FileAge="1749456476511" FileType="3072" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/sim_hw_access.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476014" FileType="1048576" />
+      <File Name="SDK/platform/devices/devassert.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476252" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/flexcan/flexcan_hw_access.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476388" FileType="1048576" />
+      <File Name="SDK/platform/drivers/inc/lpuart_driver.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476200" FileType="1048576" />
+      <File Name="Generated_Code/can_pal1.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476446" FileType="45637" CompNumb="12" />
+      <File Name="Sources/main.c" FileDate="2025-06-09, 16:07:00" FileAge="1749456420383" FileType="128" />
+      <File Name="SDK/platform/drivers/src/interrupt/interrupt_manager.c" FileDate="2025-06-09, 16:07:55" FileAge="1749456475908" FileType="1048576" />
+      <File Name="Generated_Code/lpuart1.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476454" FileType="45637" CompNumb="9" />
+      <File Name="SDK/platform/drivers/src/flexcan/flexcan_hw_access.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476376" FileType="1048576" />
+      <File Name="Generated_Code/can_pal0.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476451" FileType="45637" CompNumb="11" />
+      <File Name="SDK/platform/drivers/src/clock/S32K1xx/pmc_hw_access.h" FileDate="2025-06-09, 16:07:55" FileAge="1749456475989" FileType="1048576" />
+      <File Name="Generated_Code/lpuart1.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476452" FileType="45637" CompNumb="9" />
+      <File Name="SDK/platform/devices/S32K144/include/S32K144.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476360" FileType="1048576" />
+      <File Name="Generated_Code/can_pal0.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476449" FileType="45637" CompNumb="11" />
+      <File Name="SDK/platform/devices/startup.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476306" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/edma/edma_irq.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476089" FileType="1048576" />
+      <File Name="SDK/platform/pal/src/can/can_pal.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476214" FileType="1048576" />
+      <File Name="SDK/platform/drivers/inc/edma_driver.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476102" FileType="1048576" />
+      <File Name="SDK/platform/devices/S32K144/include/S32K144_features.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476346" FileType="1048576" />
+      <File Name="SDK/platform/devices/device_registers.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476274" FileType="1048576" />
+      <File Name="SDK/platform/devices/startup.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476318" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/edma/edma_irq.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476066" FileType="1048576" />
+      <File Name="SDK/platform/drivers/inc/clock.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476025" FileType="1048576" />
+      <File Name="SDK/platform/drivers/inc/interrupt_manager.h" FileDate="2025-06-09, 16:07:55" FileAge="1749456475920" FileType="1048576" />
+      <File Name="SDK/platform/pal/inc/can_pal_mapping.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476228" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/lpuart/lpuart_irq.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476188" FileType="1048576" />
+      <File Name="SDK/platform/drivers/src/lpuart/lpuart_irq.c" FileDate="2025-06-09, 16:07:56" FileAge="1749456476184" FileType="1048576" />
+      <File Name="Generated_Code/dmaController1.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476458" FileType="45637" CompNumb="6" />
+      <File Name="SDK/platform/devices/common/s32_core_cm4.h" FileDate="2025-06-09, 16:07:56" FileAge="1749456476292" FileType="1048576" />
+    </GeneratedByPE>
+  </GeneratedFilesList>
+  <CodeGenReference>1</CodeGenReference>
+</CodeGenerationInfo>

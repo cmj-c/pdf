@@ -1,0 +1,45 @@
+# Keil Generated output files in the sub-directories .\Listings and .\Objects
+*.lst
+*.o
+*.d
+*.crf
+*.lnp
+*.axf
+*.htm
+*.build_log.htm
+*.dep
+*.iex
+*.i
+*_2i
+*.l2p
+*.fed
+*.map
+*.hex
+*.bin
+*.Bak
+
+#Keil Project screen layout file
+*.uvguix.*
+*.uvgui.*
+
+#JLINK file
+JLinkLog.txt
+*.dbgconf
+*.xml
+*.launch
+*.mk
+*.args
+.flexcan_encrypted_s32k144.g_x
+.flexcan_encrypted_s32k144.g_c
+ProcessorExpert.pe
+.settings/com.freescale.s32ds.cross.wizard.prefs
+.settings/com.nxp.s32ds.cle.runtime.component.prefs
+.settings/com.processorexpert.core.ide.newprojectwizard.prefs
+.settings/org.eclipse.cdt.codan.core.prefs
+.settings/org.eclipse.cdt.core.prefs
+.settings/org.eclipse.core.resources.prefs
+.vscode/settings.json
+Documentation/flexcan_encrypted_s32k144.txt
+description.txt
+Debug_FLASH/uds_boot.elf
+Doxygen/flexcan_encrypted.dox
